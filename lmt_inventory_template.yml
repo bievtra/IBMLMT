@@ -115,7 +115,7 @@ all:
     ##   to the License Metric Tool server API while decommissioning computers.
     #####################################################################################
     
-    # lmt_server_token:
+    # lmt_server_token: 38d8b94214d9ea555f71cff0c08012e84aa6381b
     #####################################################################################
     ## Parameter        | lmt_server_token
     ##===================================================================================
@@ -213,7 +213,7 @@ all:
     ##   Software scan after each execution will automatically trigger pack results.
     #####################################################################################
 
-    # lmt_scanner_software_scans_frequency:
+    # lmt_scanner_software_scans_frequency: DAILY
     #####################################################################################
     ## Parameter        | lmt_scanner_software_scans_frequency
     ##===================================================================================
